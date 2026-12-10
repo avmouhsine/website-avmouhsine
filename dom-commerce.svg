@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3b66"/><stop offset="1" stop-color="#0f1f38"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6b38a"/><stop offset="1" stop-color="#b9805a"/></linearGradient>
+<linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c58d62"/><stop offset="1" stop-color="#8f5a38"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#c9a36a" stop-opacity=".45"/><stop offset="1" stop-color="#c9a36a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="350" fill="url(#bg)"/><rect width="800" height="350" fill="url(#glow)"/>
+<!-- city skyline -->
+<g fill="#2b4a78" opacity=".8"><rect x="20" y="150" width="60" height="200"/><rect x="90" y="110" width="50" height="240"/><rect x="150" y="170" width="70" height="180"/><rect x="590" y="130" width="60" height="220"/><rect x="660" y="90" width="50" height="260"/><rect x="720" y="160" width="70" height="190"/></g>
+<g fill="#c9a36a" opacity=".5"><rect x="100" y="125" width="8" height="8"/><rect x="120" y="125" width="8" height="8"/><rect x="100" y="150" width="8" height="8"/><rect x="670" y="110" width="8" height="8"/><rect x="690" y="110" width="8" height="8"/><rect x="670" y="135" width="8" height="8"/><rect x="35" y="170" width="8" height="8"/><rect x="740" y="180" width="8" height="8"/></g>
+<!-- sleeves -->
+<path d="M0 230 L250 175 L300 230 L0 320 Z" fill="#2c2f36"/><path d="M800 230 L550 175 L500 230 L800 320 Z" fill="#4a3a2a"/>
+<rect x="238" y="170" width="30" height="66" rx="6" fill="#f2f2f2" transform="rotate(-12 253 203)"/><rect x="532" y="170" width="30" height="66" rx="6" fill="#f2f2f2" transform="rotate(12 547 203)"/>
+<!-- handshake -->
+<path d="M265 185 Q330 160 395 175 L440 200 Q450 215 435 222 L380 205 Q350 225 310 230 L285 236 Z" fill="url(#skin)"/>
+<path d="M535 185 Q470 165 420 172 L370 196 Q360 212 378 218 L420 205 Q450 228 490 232 L515 236 Z" fill="url(#skin2)"/>
+<g stroke="#7a4a2a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"><path d="M392 192 Q402 200 398 212"/><path d="M405 188 Q415 197 411 209"/><path d="M418 186 Q428 195 424 206"/></g>
+<!-- documents & coins -->
+<g transform="translate(330 255)"><rect x="0" y="0" width="140" height="70" rx="4" fill="#fffdf7"/><g stroke="#b9a47a" stroke-width="4" stroke-linecap="round"><line x1="14" y1="18" x2="120" y2="18"/><line x1="14" y1="34" x2="110" y2="34"/><line x1="14" y1="50" x2="90" y2="50"/></g></g>
+<g fill="#e0b85a" stroke="#a8802f" stroke-width="2"><ellipse cx="520" cy="300" rx="26" ry="9"/><ellipse cx="520" cy="292" rx="26" ry="9"/><ellipse cx="520" cy="284" rx="26" ry="9"/><ellipse cx="560" cy="305" rx="26" ry="9"/><ellipse cx="560" cy="297" rx="26" ry="9"/></g>
+</svg>
